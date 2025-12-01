@@ -1,28 +1,22 @@
 # Node/JS
 *.js text eol=lf
-*.json text eol=lf
-*.css text eol=lf
-*.html text eol=lf
 *.mjs text eol=lf
+*.cjs text eol=lf
 *.jsx text eol=lf
+*.ts text eol=lf
+*.tsx text eol=lf
+*.json text eol=lf
+
+# CSS, HTML, Markdown
+*.css text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.md text eol=lf
 
 # Python
 *.py text eol=lf
+
 # Set default behavior to automatically normalize line endings
 * text=auto
 
-# Node / JavaScript / JSON files
-*.js     text eol=lf
-*.mjs    text eol=lf
-*.cjs    text eol=lf
-*.jsx    text eol=lf
-*.ts     text eol=lf
-*.tsx    text eol=lf
-*.json   text eol=lf
-
-# CSS, HTML, Markdown
-*.css    text eol=lf
-*.scss   text eol=lf
-*.html   text eol=lf
-*.md     text eol=lf
 

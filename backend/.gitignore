@@ -5,16 +5,8 @@
 .env.production
 .env.test
 
-# Ignore .env files in backend and frontend folders
-backend/.env
-frontend/.env
 # Node Modules
-frontend/node_modules/
 node_modules/
-
-# Next.js build
-.next/
-out/
 
 # Python
 backend/__pycache__/
@@ -22,13 +14,14 @@ backend/.venv/
 backend/venv/
 *.pyc
 
-# Environment files
-*.env
-*.env.local
-
 # Uploads
 backend/uploads/
 uploads/
 
 # Logs
 *.log
+
+# Next.js build (irrelevant for backend, but okay if repo includes frontend)
+.next/
+out/
+frontend/node_modules/
